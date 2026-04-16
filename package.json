@@ -1,0 +1,21 @@
+{
+  "name": "expert-debate",
+  "version": "1.0.0",
+  "description": "Adversarial brainstorm using conflicting expert role personas across AI models. Claude Code skill.",
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "agent-skills",
+    "liangyi",
+    "brainstorm",
+    "adversarial-review",
+    "expert-roles",
+    "best-minds"
+  ],
+  "author": "WENBO XIA",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wenboxia/expert-debate"
+  }
+}
